@@ -71,7 +71,7 @@ pydantic==2.12.3
 pydantic_core==2.41.4
 pydantic-settings==2.11.0
 PyJWT==2.10.1
-python-dotenv==1.2.1
+python-dotenv==1.2.2
 requests==2.28.2
 requests-oauthlib==2.0.0
 sentry-sdk==1.45.1
